@@ -26,29 +26,87 @@ export const about = {
 
 export const projects = [
   {
-    title: "AI Photo Enhancer",
-    category: "Deep Learning / Computer Vision",
-    description:
-      "Hybrid restoration pipeline combining Real-ESRGAN, GFPGAN and Restormer with custom OpenCV modules. FastAPI backend with tiled GPU inference and a React + TypeScript before/after UI.",
-    stack: ["Python", "PyTorch", "OpenCV", "FastAPI", "React", "TypeScript"],
-    repo: "",
-  },
-  {
     title: "My Academia",
     category: "AI Academic System",
     description:
-      "RAG assistant for academic Q&A and quiz generation over uploaded documents using PyMuPDF, ChromaDB and Gemini. Dockerised full-stack app with Jenkins CI/CD.",
+      "AI-powered academic assistant for contextual Q&A, automated quiz generation and module progress tracking.",
+    highlights: [
+      "RAG pipeline with FastAPI, Gemini API and Sentence-Transformers over PyMuPDF chunks indexed in ChromaDB with source citations.",
+      "Full-stack React, Express.js and MongoDB app with authentication, module management and academic progress tracking.",
+      "Dockerised microservices with Jenkins CI/CD deployed on a self-hosted Ubuntu Linux server via secure tunneling.",
+    ],
     stack: [
       "Python",
       "FastAPI",
+      "Gemini API",
+      "ChromaDB",
       "React",
       "Node.js",
+      "Express.js",
       "MongoDB",
-      "ChromaDB",
       "Docker",
       "Jenkins",
     ],
     repo: "https://github.com/Mesit-Rathnayake/my_academia.git",
+  },
+  {
+    title: "MOH Connect",
+    category: "Healthcare Platform / Group project",
+    status: "In progress",
+    description:
+      "Multi-role maternal and child healthcare management platform for Midwives, Mothers, Doctors and Administrators.",
+    highlights: [
+      "Interactive WHO growth charts, clinical risk alerts, Thriposha workflows and trilingual EPI immunization tracking (EN / SI / TA).",
+      "Spring Boot & Spring Data JPA REST APIs on MySQL (TiDB Cloud) with JWT role-based auth, audit logs and NIC/email login.",
+      "Spring Cache, TTL client caching, skeleton loading and automated tests with JUnit and React Testing Library.",
+    ],
+    stack: [
+      "Java 17",
+      "Spring Boot",
+      "React",
+      "Tailwind CSS",
+      "MySQL",
+      "TiDB Cloud",
+      "JWT",
+      "JUnit",
+      "Jest",
+    ],
+    repo: "https://github.com/Mesit-Rathnayake/OHM.git",
+  },
+  {
+    title: "AI Photo Enhancer",
+    category: "Deep Learning / Computer Vision",
+    description:
+      "Privacy-first, local-execution image restoration pipeline combining deep learning models with classical OpenCV modules.",
+    highlights: [
+      "Orchestrates Real-ESRGAN, GFPGAN and Restormer for blind deblurring, 2x/4x super-resolution and facial reconstruction.",
+      "Custom OpenCV & NumPy modules for lens distortion correction, artifact recovery and edge-preserving skin smoothing.",
+      "Async FastAPI backend with memory-aware tiled GPU inference, batch ZIP exports and a React + TypeScript before/after slider.",
+    ],
+    stack: [
+      "Python",
+      "PyTorch",
+      "OpenCV",
+      "Real-ESRGAN",
+      "GFPGAN",
+      "Restormer",
+      "FastAPI",
+      "React",
+      "TypeScript",
+    ],
+    repo: "",
+  },
+  {
+    title: "Classroom Engagement Monitoring",
+    category: "AI / Computer Vision",
+    description:
+      "Exploratory computer vision system analyzing student attention in real time from facial landmarks.",
+    highlights: [
+      "Estimates attention using Eye Aspect Ratio (EAR) and head pose tracking built with OpenCV, dlib, NumPy and SciPy.",
+      "Live Streamlit dashboard visualizing the real-time video feed alongside engagement metrics.",
+    ],
+    stack: ["Python", "OpenCV", "dlib", "Streamlit", "NumPy", "SciPy"],
+    repo: "https://github.com/Mesit-Rathnayake/classroom-engagement-system.git",
   },
   {
     title: "BudgetBuddy",
@@ -68,23 +126,6 @@ export const projects = [
       "Prometheus",
     ],
     repo: "https://github.com/Mesit-Rathnayake/budgetbuddy.git",
-  },
-  {
-    title: "Classroom Engagement Monitoring",
-    category: "AI / Computer Vision",
-    description:
-      "Estimates student attention from facial landmarks using Eye Aspect Ratio and head pose, with a live Streamlit dashboard.",
-    stack: ["Python", "OpenCV", "dlib", "Streamlit", "NumPy", "SciPy"],
-    repo: "",
-  },
-  {
-    title: "MOH Connect",
-    category: "Healthcare Platform / Group project",
-    status: "In progress",
-    description:
-      "Role-based maternal and child healthcare management system. I build the frontend UI and integrate the REST APIs.",
-    stack: ["React", "Tailwind CSS", "React Router", "REST APIs"],
-    repo: "https://github.com/Mesit-Rathnayake/OHM.git",
   },
   {
     title: "FoundIT",

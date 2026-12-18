@@ -49,9 +49,26 @@ function ProjectRow({ project, number, open, onToggle }) {
               <div>
                 <p className="label mb-4 md:hidden">{project.category}</p>
 
-                <p className="max-w-2xl text-lg leading-relaxed text-muted">
+                <p className="max-w-2xl text-base leading-relaxed text-fg/90 sm:text-lg">
                   {project.description}
                 </p>
+
+                {project.highlights?.length > 0 && (
+                  <ul className="mt-4 max-w-2xl space-y-2">
+                    {project.highlights.map((item) => (
+                      <li
+                        key={item}
+                        className="flex items-start gap-2.5 text-sm leading-relaxed text-muted"
+                      >
+                        <span
+                          aria-hidden="true"
+                          className="mt-2 h-1 w-1 shrink-0 rounded-full bg-accent/80"
+                        />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
 
                 <ul className="mt-6 flex flex-wrap gap-2">
                   {project.stack.map((tech) => (
